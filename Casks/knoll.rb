@@ -2,26 +2,26 @@
 require_relative "../lib/github_private_release_download_strategy"
 
 cask "knoll" do
-  version "0.3.0"
-  sha256 "5b212c10e9b039ca835237533c2ece53039643dafebd86ceae4ac93e353f67ee"
+  version "0.3.1"
+  sha256 "15e521d6a7f61b1627733ab9a4236d5839cf79821b4b20a9af4faaaf2a385c08"
 
-  url "https://api.github.com/repos/mburakdonmez/knoll/releases/assets/890437278",
+  url "https://api.github.com/repos/mburakdonmez/knoll/releases/assets/894903724",
       using: GitHubPrivateReleaseDownloadStrategy
   name "Knoll"
   desc "Isolated Linux desktops and shells for people and AI agents"
   homepage "https://github.com/mburakdonmez/knoll"
 
-  depends_on macos: :big_sur
+  depends_on :macos
 
   app "Knoll.app"
-
-  uninstall quit: "com.mburakdonmez.knoll"
 
   # Removes the knoll links that the app made (desktop/README.md). No app code runs: it can be quarantined.
   uninstall_postflight_steps do
     remove "/usr/local/bin/knoll", base: :absolute, symlink_target_contains: ".app/Contents/Resources/bin/knoll"
     remove ".local/bin/knoll", base: :home, symlink_target_contains: ".app/Contents/Resources/bin/knoll"
   end
+
+  uninstall quit: "com.mburakdonmez.knoll"
 
   zap trash: [
     "~/.knoll",

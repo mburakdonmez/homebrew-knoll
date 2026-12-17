@@ -4,32 +4,32 @@ require_relative "../lib/github_private_release_download_strategy"
 class Knoll < Formula
   desc "Isolated Linux desktops and shells for people and AI agents"
   homepage "https://github.com/mburakdonmez/knoll"
-  version "0.3.0"
+  version "0.3.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://api.github.com/repos/mburakdonmez/knoll/releases/assets/890437079",
+      url "https://api.github.com/repos/mburakdonmez/knoll/releases/assets/894903423",
           using: GitHubPrivateReleaseDownloadStrategy
-      sha256 "800c67f3b3d61488cc4defc25b7438134d50bd7b2bb4cbe96c0da6e0b6e29b4b"
+      sha256 "fa6d49885df35d56652a45583a02194368cd68e24ecd03b877a3a3604c1e443e"
     end
     on_intel do
-      url "https://api.github.com/repos/mburakdonmez/knoll/releases/assets/890437080",
+      url "https://api.github.com/repos/mburakdonmez/knoll/releases/assets/894903424",
           using: GitHubPrivateReleaseDownloadStrategy
-      sha256 "b9f1b0f9dbe9a53bb0ab5f1dc3750b9ea243935c9469e41e900ccb2d07f90ac8"
+      sha256 "1f193e78365c39beabb33a335c7d5dfcb3cf0683a374e3f8c0496aa135c0e045"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://api.github.com/repos/mburakdonmez/knoll/releases/assets/890437082",
+      url "https://api.github.com/repos/mburakdonmez/knoll/releases/assets/894903425",
           using: GitHubPrivateReleaseDownloadStrategy
-      sha256 "27dbfc696124062650b3317fcb7c33f389631dccf21e837ab42e470bfa6ac6fc"
+      sha256 "97d652bee85edc84c4acd138742fed0dfbdd54dc6ef693df076809afe588d6fd"
     end
     on_intel do
-      url "https://api.github.com/repos/mburakdonmez/knoll/releases/assets/890437086",
+      url "https://api.github.com/repos/mburakdonmez/knoll/releases/assets/894903432",
           using: GitHubPrivateReleaseDownloadStrategy
-      sha256 "8bac10320834f883733ebcc02cb74f3604d9bdd4175a717cb51b43fd3097da0e"
+      sha256 "1006368cf2848a916440b6f411e2635955fedda6920e9626116e433e5684d3de"
     end
   end
 
