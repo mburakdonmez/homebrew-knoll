@@ -5,6 +5,7 @@
 | Command | Installs |
 |---|---|
 | `brew tap mburakdonmez/knoll` | This tap |
+| `brew trust mburakdonmez/knoll` | Once: Homebrew asks you to trust a third-party tap |
 | `brew install --formula mburakdonmez/knoll/knoll` | The `knoll` CLI and server (macOS, Linux) |
 | `brew install --cask mburakdonmez/knoll/knoll` | The Knoll desktop app (macOS) |
 
