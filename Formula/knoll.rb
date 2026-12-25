@@ -6,23 +6,23 @@ class Knoll < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/mburakdonmez/knoll/releases/download/v0.3.1/knoll_0.3.1_darwin_arm64.tar.gz"
-      sha256 "fa6d49885df35d56652a45583a02194368cd68e24ecd03b877a3a3604c1e443e"
+      url "https://github.com/mburakdonmez/knoll/releases/download/v0.3.2/knoll_0.3.2_darwin_arm64.tar.gz"
+      sha256 "7418c274f3fdd8256e5cab7ab6d7cd511af6e89929f52166949e4ce76fd33ff6"
     end
     on_intel do
-      url "https://github.com/mburakdonmez/knoll/releases/download/v0.3.1/knoll_0.3.1_darwin_amd64.tar.gz"
-      sha256 "1f193e78365c39beabb33a335c7d5dfcb3cf0683a374e3f8c0496aa135c0e045"
+      url "https://github.com/mburakdonmez/knoll/releases/download/v0.3.2/knoll_0.3.2_darwin_amd64.tar.gz"
+      sha256 "632a078c5971fe9fd12cd9b2abfbfa8bef3477b4e59bda9861b317a89fbabc7d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mburakdonmez/knoll/releases/download/v0.3.1/knoll_0.3.1_linux_arm64.tar.gz"
-      sha256 "97d652bee85edc84c4acd138742fed0dfbdd54dc6ef693df076809afe588d6fd"
+      url "https://github.com/mburakdonmez/knoll/releases/download/v0.3.2/knoll_0.3.2_linux_arm64.tar.gz"
+      sha256 "4072aea97f1824bde0cc84c1162a1ad999b19c93f8b9346dca9a1ef278cb1017"
     end
     on_intel do
-      url "https://github.com/mburakdonmez/knoll/releases/download/v0.3.1/knoll_0.3.1_linux_amd64.tar.gz"
-      sha256 "1006368cf2848a916440b6f411e2635955fedda6920e9626116e433e5684d3de"
+      url "https://github.com/mburakdonmez/knoll/releases/download/v0.3.2/knoll_0.3.2_linux_amd64.tar.gz"
+      sha256 "3419aae8438486bc4237c0a6685413fff606aa0d88975e1de22163bdf73f7fbb"
     end
   end
 
